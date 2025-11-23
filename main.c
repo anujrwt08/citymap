@@ -6,7 +6,7 @@ int main() {
     int n;
 
     printf("%s\n=============================================\n", BLUE);
-    printf("      🗺️  CITY MAP NAVIGATION SYSTEM 🗺️ \n", BOLD, RESET);
+    printf("        CITY MAP NAVIGATION SYSTEM  \n", BOLD, RESET);
     printf("=============================================\n%s", BLUE, RESET);
 
     readGraphFromFile(graph, &n);
@@ -37,7 +37,7 @@ int main() {
         }
 
     } else if (choice == 2) {
-        printf("\n🌍 All Shortest Paths Between All Cities:\n");
+        printf("\n All Shortest Paths Between All Cities:\n");
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < n; j++) {
                 if (i != j) {
@@ -50,4 +50,5 @@ int main() {
     }
 
     return 0;
+
 }
